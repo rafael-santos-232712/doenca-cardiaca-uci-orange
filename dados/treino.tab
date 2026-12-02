@@ -1,0 +1,603 @@
+doenca_cardiaca	faixa_etaria	id	dataset	age	sex	cp	fbs	restecg	thalch	exang	oldpeak	chol_corrigido	trestbps_corrigido
+nao sim	ate_44 45_a_59 60_ou_mais	continuous	Cleveland Hungary Switzerland VA\ Long\ Beach	continuous	Female Male	asymptomatic atypical\ angina non-anginal typical\ angina	False True	lv\ hypertrophy normal st-t\ abnormality	continuous	False True	continuous	continuous	continuous
+class	meta	meta	meta										
+sim	60_ou_mais	77	Cleveland	60	Male	asymptomatic	False	lv hypertrophy	141	True	2.8	258	125
+sim	45_a_59	570	Hungary	53	Male	asymptomatic	False	st-t abnormality	120	True	1.5	285	180
+sim	45_a_59	279	Cleveland	57	Male	atypical angina	False	lv hypertrophy	164	False	0	232	154
+nao	60_ou_mais	174	Cleveland	62	Female	asymptomatic	False	lv hypertrophy	157	False	1.2	394	140
+nao	45_a_59	164	Cleveland	58	Female	asymptomatic	False	lv hypertrophy	122	False	1	248	100
+sim	ate_44	530	Hungary	38	Male	asymptomatic	False	normal	150	True	1	247.22	110
+sim	60_ou_mais	756	VA Long Beach	64	Male	asymptomatic	False	st-t abnormality	122	True	1	247.22	144
+sim	45_a_59	648	Switzerland	54	Male	asymptomatic	False	normal	150	False	1.5	247.22	180
+nao	45_a_59	64	Cleveland	54	Female	non-anginal	True	normal	170	False	0	304	135
+sim	45_a_59	572	Hungary	55	Male	typical angina	False	normal	136	False	0	295	140
+nao	45_a_59	90	Cleveland	51	Female	non-anginal	False	lv hypertrophy	149	False	0.5	256	130
+sim	60_ou_mais	144	Cleveland	64	Male	non-anginal	False	normal	131	True	1.8	309	125
+nao	ate_44	336	Hungary	39	Male	atypical angina	False	normal	160	True	1	200	120
+nao	ate_44	278	Cleveland	39	Female	non-anginal	False	normal	152	False	0	220	138
+nao	60_ou_mais	195	Cleveland	68	Female	non-anginal	False	lv hypertrophy	115	False	1.5	211	120
+sim	60_ou_mais	155	Cleveland	64	Male	asymptomatic	False	lv hypertrophy	96	True	2.2	246	120
+nao	45_a_59	419	Hungary	50	Male	asymptomatic	False	normal	140	True	0	215	150
+sim	45_a_59	646	Switzerland	54	Male	asymptomatic	False	normal	155	False	0	247.22	120
+sim	ate_44	496	Hungary	36	Male	atypical angina	False	normal	160	False	3	267	120
+sim	60_ou_mais	694	Switzerland	62	Male	asymptomatic	False	normal	128	True	2.5	247.22	115
+sim	60_ou_mais	714	Switzerland	69	Male	asymptomatic	False	normal	130	False	0	247.22	135
+nao	45_a_59	801	VA Long Beach	58	Male	asymptomatic	True	normal	69	False	1	458	132
+sim	45_a_59	883	VA Long Beach	57	Male	asymptomatic	False	lv hypertrophy	119	True	3	173	156
+sim	45_a_59	657	Switzerland	56	Male	asymptomatic	False	st-t abnormality	100	True	-1	247.22	120
+sim	60_ou_mais	684	Switzerland	61	Male	asymptomatic	False	normal	105	True	0	247.22	125
+sim	45_a_59	574	Hungary	55	Male	asymptomatic	False	normal	96	True	2	248	145
+nao	ate_44	370	Hungary	43	Male	atypical angina	False	normal	138	False	0	207	142
+nao	45_a_59	161	Cleveland	46	Male	atypical angina	True	normal	156	False	0	197	101
+nao	45_a_59	292	Cleveland	55	Female	atypical angina	False	normal	166	False	1.2	342	132
+nao	45_a_59	423	Hungary	51	Female	non-anginal	False	normal	120	False	0.5	200	150
+nao	45_a_59	180	Cleveland	53	Male	non-anginal	True	lv hypertrophy	173	False	0	246	130
+sim	45_a_59	546	Hungary	54	Male	asymptomatic	False	normal	91	True	1	242	130
+nao	45_a_59	463	Hungary	55	Male	atypical angina	True	normal	137	False	0	256	120
+sim	60_ou_mais	716	Switzerland	70	Male	asymptomatic	False	st-t abnormality	92	True	0	247.22	115
+sim	60_ou_mais	824	VA Long Beach	63	Male	asymptomatic	False	st-t abnormality	121	True	1	305	96
+sim	45_a_59	843	VA Long Beach	54	Male	asymptomatic	True	normal	112	True	2	202	130
+sim	45_a_59	283	Cleveland	55	Female	asymptomatic	False	st-t abnormality	130	True	2	205	128
+sim	60_ou_mais	300	Cleveland	68	Male	asymptomatic	True	normal	141	False	3.4	193	144
+nao	60_ou_mais	274	Cleveland	71	Female	asymptomatic	False	normal	125	False	1.6	149	112
+nao	ate_44	226	Cleveland	34	Female	atypical angina	False	normal	192	False	0.7	210	118
+sim	45_a_59	513	Hungary	49	Female	non-anginal	False	normal	156	False	1	180	160
+sim	45_a_59	674	Switzerland	59	Male	asymptomatic	False	normal	115	True	1	247.22	135
+nao	ate_44	187	Cleveland	42	Male	non-anginal	True	normal	194	False	0.8	240	120
+nao	45_a_59	445	Hungary	54	Female	atypical angina	True	normal	140	False	0	230	120
+nao	45_a_59	447	Hungary	54	Female	atypical angina	False	st-t abnormality	155	False	0	253	130
+sim	45_a_59	525	Hungary	59	Female	asymptomatic	True	st-t abnormality	130	True	1.5	338	130
+nao	45_a_59	469	Hungary	55	Male	asymptomatic	False	normal	110	True	0.5	229	140
+sim	60_ou_mais	111	Cleveland	61	Female	asymptomatic	False	lv hypertrophy	146	True	1	307	145
+sim	60_ou_mais	720	Switzerland	74	Male	atypical angina	False	st-t abnormality	123	False	1.3	247.22	145
+nao	ate_44	356	Hungary	42	Female	non-anginal	False	st-t abnormality	137	False	0	211	115
+sim	45_a_59	886	VA Long Beach	48	Male	asymptomatic	False	normal	159	True	1.5	247.22	140
+sim	60_ou_mais	842	VA Long Beach	74	Male	asymptomatic	True	st-t abnormality	130	True	4	258	150
+sim	ate_44	556	Hungary	43	Male	asymptomatic	False	normal	120	True	1	175	120
+nao	60_ou_mais	49	Cleveland	65	Female	non-anginal	True	lv hypertrophy	157	False	0.8	417	140
+nao	ate_44	318	Hungary	35	Male	atypical angina	False	lv hypertrophy	180	False	0	308	120
+nao	ate_44	330	Hungary	37	Male	asymptomatic	False	normal	158	False	0	315	130
+sim	60_ou_mais	597	Hungary	65	Male	asymptomatic	False	st-t abnormality	115	True	1	275	130
+sim	ate_44	603	Switzerland	38	Female	asymptomatic	False	normal	156	False	0	247.22	110
+nao	ate_44	102	Cleveland	34	Male	typical angina	False	lv hypertrophy	174	False	0	182	118
+sim	45_a_59	638	Switzerland	53	Male	atypical angina	False	normal	95	False	0	247.22	120
+sim	60_ou_mais	711	Switzerland	67	Male	typical angina	False	lv hypertrophy	125	False	0	247.22	145
+sim	60_ou_mais	119	Cleveland	63	Male	asymptomatic	True	lv hypertrophy	132	True	1.8	330	130
+nao	60_ou_mais	228	Cleveland	67	Female	non-anginal	False	normal	172	False	0	277	152
+nao	45_a_59	420	Hungary	51	Female	atypical angina	False	normal	170	False	0	194	160
+sim	45_a_59	569	Hungary	53	Male	non-anginal	False	normal	130	False	0	518	145
+nao	45_a_59	12	Cleveland	56	Female	atypical angina	False	lv hypertrophy	153	False	1.3	294	140
+sim	45_a_59	505	Hungary	46	Male	asymptomatic	False	normal	150	True	0	202	110
+sim	45_a_59	506	Hungary	46	Male	asymptomatic	False	normal	124	False	0	186	118
+nao	45_a_59	375	Hungary	45	Female	atypical angina	False	normal	170	False	0	237	130
+nao	ate_44	311	Hungary	32	Male	atypical angina	False	normal	155	False	0	254	125
+sim	60_ou_mais	703	Switzerland	64	Female	asymptomatic	False	normal	145	False	1.1	247.22	95
+nao	45_a_59	448	Hungary	54	Female	atypical angina	False	st-t abnormality	140	False	0	309	140
+nao	45_a_59	62	Cleveland	46	Female	non-anginal	False	lv hypertrophy	160	True	1.4	177	142
+nao	45_a_59	19	Cleveland	48	Female	non-anginal	False	normal	139	False	0.2	275	130
+sim	60_ou_mais	748	VA Long Beach	60	Male	asymptomatic	True	st-t abnormality	140	True	0.5	186	130
+nao	45_a_59	411	Hungary	49	Male	asymptomatic	False	normal	132	False	1	297	120
+sim	45_a_59	875	VA Long Beach	56	Male	asymptomatic	False	st-t abnormality	119	True	2	223	128
+sim	60_ou_mais	742	VA Long Beach	64	Male	asymptomatic	True	st-t abnormality	106	False	2	247.22	120
+sim	60_ou_mais	156	Cleveland	70	Male	asymptomatic	False	lv hypertrophy	109	False	2.4	322	130
+sim	ate_44	558	Hungary	44	Male	asymptomatic	False	normal	100	True	2	290	130
+sim	60_ou_mais	705	Switzerland	65	Male	asymptomatic	False	normal	93	True	0	247.22	115
+sim	60_ou_mais	811	VA Long Beach	75	Male	asymptomatic	False	normal	112	True	3	225	136
+nao	45_a_59	131	Cleveland	54	Male	non-anginal	False	lv hypertrophy	147	False	0.4	258	120
+sim	60_ou_mais	796	VA Long Beach	75	Male	asymptomatic	True	st-t abnormality	108	False	0	203	170
+sim	45_a_59	592	Hungary	52	Male	asymptomatic	False	normal	134	True	2	266	140
+sim	45_a_59	542	Hungary	52	Male	asymptomatic	False	normal	150	False	0	182	120
+sim	45_a_59	267	Cleveland	52	Male	asymptomatic	True	normal	156	True	1	204	128
+nao	ate_44	341	Hungary	39	Male	non-anginal	True	normal	160	False	0	147	160
+sim	ate_44	608	Switzerland	40	Male	asymptomatic	False	st-t abnormality	144	False	0	247.22	95
+sim	ate_44	497	Hungary	37	Male	asymptomatic	False	normal	130	True	1.5	207	140
+sim	45_a_59	208	Cleveland	50	Male	asymptomatic	False	lv hypertrophy	126	True	0.9	200	144
+sim	45_a_59	573	Hungary	55	Male	atypical angina	True	normal	143	True	2	292	160
+sim	45_a_59	224	Cleveland	53	Male	asymptomatic	False	normal	95	True	2	282	123
+nao	45_a_59	18	Cleveland	54	Male	asymptomatic	False	normal	160	False	1.2	239	140
+sim	60_ou_mais	900	VA Long Beach	60	Male	asymptomatic	True	lv hypertrophy	140	True	0.5	186	130
+nao	45_a_59	216	Cleveland	56	Male	typical angina	False	lv hypertrophy	162	False	1.9	193	120
+sim	ate_44	502	Hungary	41	Male	asymptomatic	False	normal	170	False	0	289	110
+sim	45_a_59	10	Cleveland	53	Male	asymptomatic	True	lv hypertrophy	155	True	3.1	203	140
+nao	60_ou_mais	40	Cleveland	61	Male	non-anginal	True	normal	137	True	1	243	150
+sim	45_a_59	673	Switzerland	59	Male	asymptomatic	False	normal	119	True	0.9	247.22	125
+nao	60_ou_mais	258	Cleveland	76	Female	non-anginal	False	st-t abnormality	116	False	1.1	197	140
+nao	45_a_59	408	Hungary	49	Female	non-anginal	False	st-t abnormality	135	False	0	207	130
+sim	ate_44	503	Hungary	41	Male	asymptomatic	False	normal	138	True	1	237	120
+nao	45_a_59	163	Cleveland	54	Female	non-anginal	False	normal	158	False	1.6	214	110
+nao	60_ou_mais	263	Cleveland	60	Female	typical angina	False	normal	171	False	0.9	240	150
+sim	ate_44	612	Switzerland	43	Male	asymptomatic	False	normal	122	False	1.5	247.22	100
+sim	60_ou_mais	893	VA Long Beach	67	Male	asymptomatic	False	st-t abnormality	122	True	2	219	140
+sim	45_a_59	297	Cleveland	59	Male	asymptomatic	True	lv hypertrophy	90	False	1	176	164
+sim	45_a_59	643	Switzerland	53	Male	asymptomatic	False	normal	120	False	1.5	247.22	125
+nao	45_a_59	288	Cleveland	58	Male	atypical angina	False	normal	144	False	0.4	220	125
+nao	ate_44	352	Hungary	41	Male	atypical angina	False	st-t abnormality	160	False	0	291	120
+nao	45_a_59	731	VA Long Beach	56	Male	atypical angina	False	st-t abnormality	140	False	0	166	126
+nao	45_a_59	126	Cleveland	45	Female	atypical angina	False	lv hypertrophy	175	False	0.6	234	130
+nao	45_a_59	22	Cleveland	58	Female	typical angina	True	lv hypertrophy	162	False	1	283	150
+nao	45_a_59	468	Hungary	55	Male	asymptomatic	False	normal	140	False	0	270	120
+nao	45_a_59	460	Hungary	55	Female	atypical angina	False	st-t abnormality	160	False	0	344	110
+nao	45_a_59	446	Hungary	54	Female	atypical angina	False	normal	150	False	1.5	273	120
+nao	60_ou_mais	130	Cleveland	62	Female	asymptomatic	False	normal	163	False	0	209	124
+sim	60_ou_mais	244	Cleveland	61	Male	typical angina	False	normal	145	False	2.6	234	134
+sim	45_a_59	635	Switzerland	52	Male	asymptomatic	False	normal	128	True	2	247.22	135
+nao	ate_44	371	Hungary	44	Female	asymptomatic	False	st-t abnormality	115	False	0	218	120
+nao	ate_44	342	Hungary	39	Male	asymptomatic	False	normal	132	False	0	273	110
+sim	45_a_59	785	VA Long Beach	58	Male	atypical angina	True	normal	110	True	2	247.22	126
+nao	60_ou_mais	186	Cleveland	63	Female	atypical angina	False	normal	179	False	0	195	140
+sim	45_a_59	229	Cleveland	54	Male	asymptomatic	False	lv hypertrophy	108	True	0	206	110
+nao	45_a_59	289	Cleveland	56	Male	atypical angina	False	lv hypertrophy	163	False	0	221	130
+nao	45_a_59	397	Hungary	48	Female	non-anginal	False	normal	125	False	0	195	120
+sim	45_a_59	535	Hungary	46	Male	asymptomatic	False	normal	115	True	0	231	120
+sim	45_a_59	814	VA Long Beach	58	Male	asymptomatic	False	normal	110	False	0	198	110
+sim	60_ou_mais	285	Cleveland	61	Male	asymptomatic	False	normal	161	False	0	203	148
+sim	45_a_59	157	Cleveland	51	Male	asymptomatic	False	normal	173	True	1.6	299	140
+nao	45_a_59	405	Hungary	49	Female	atypical angina	False	normal	160	False	0	247.22	110
+sim	45_a_59	96	Cleveland	52	Male	asymptomatic	False	normal	161	True	0	255	128
+sim	45_a_59	39	Cleveland	55	Male	asymptomatic	False	normal	132	True	1.2	353	132
+nao	ate_44	344	Hungary	40	Male	atypical angina	False	normal	150	False	0	275	130
+sim	45_a_59	512	Hungary	48	Male	asymptomatic	False	normal	103	True	1	268	160
+nao	ate_44	722	VA Long Beach	44	Male	asymptomatic	False	st-t abnormality	127	False	0	209	130
+sim	45_a_59	23	Cleveland	58	Male	atypical angina	False	lv hypertrophy	160	False	1.8	284	120
+sim	45_a_59	560	Hungary	47	Female	non-anginal	True	normal	170	False	0	248	135
+sim	45_a_59	537	Hungary	48	Male	asymptomatic	True	st-t abnormality	150	True	2	275	122
+sim	45_a_59	550	Hungary	55	Male	asymptomatic	False	normal	128	True	1.5	268	140
+nao	ate_44	241	Cleveland	41	Male	atypical angina	False	normal	153	False	0	235	110
+sim	45_a_59	780	VA Long Beach	59	Male	asymptomatic	True	lv hypertrophy	120	True	0	247.22	178
+sim	45_a_59	619	Switzerland	47	Male	non-anginal	False	normal	118	True	1	247.22	155
+nao	45_a_59	454	Hungary	54	Male	atypical angina	False	normal	110	False	0	246	120
+nao	45_a_59	172	Cleveland	53	Male	asymptomatic	False	lv hypertrophy	111	True	0	226	142
+nao	ate_44	357	Hungary	42	Male	atypical angina	False	normal	150	False	0	196	120
+sim	60_ou_mais	816	VA Long Beach	63	Male	asymptomatic	True	st-t abnormality	88	True	2	267	160
+sim	ate_44	819	VA Long Beach	43	Male	asymptomatic	False	normal	120	False	0.5	247.22	122
+sim	45_a_59	520	Hungary	54	Male	asymptomatic	False	normal	140	False	0	216	125
+sim	ate_44	58	Cleveland	41	Male	asymptomatic	False	lv hypertrophy	158	False	0	172	110
+sim	45_a_59	823	VA Long Beach	48	Male	non-anginal	False	st-t abnormality	110	True	1	247.22	102
+nao	60_ou_mais	245	Cleveland	60	Female	non-anginal	True	normal	96	False	0	178	120
+sim	45_a_59	916	VA Long Beach	54	Female	asymptomatic	True	st-t abnormality	154	False	0	333	127
+sim	45_a_59	578	Hungary	58	Male	atypical angina	False	st-t abnormality	99	True	2	164	136
+nao	45_a_59	87	Cleveland	47	Male	non-anginal	False	lv hypertrophy	156	False	0	257	138
+sim	45_a_59	767	VA Long Beach	59	Male	asymptomatic	False	normal	117	True	1.3	233	122
+nao	45_a_59	413	Hungary	50	Female	atypical angina	False	normal	145	False	0	202	110
+nao	45_a_59	427	Hungary	52	Female	atypical angina	False	normal	148	False	0	210	120
+nao	45_a_59	410	Hungary	49	Male	non-anginal	False	normal	172	False	0	187	140
+nao	45_a_59	82	Cleveland	53	Female	asymptomatic	False	lv hypertrophy	143	False	0.4	264	130
+sim	45_a_59	252	Cleveland	58	Male	asymptomatic	False	normal	105	False	2	218	146
+nao	ate_44	365	Hungary	43	Female	atypical angina	False	st-t abnormality	175	False	0	215	120
+nao	45_a_59	389	Hungary	47	Female	atypical angina	False	normal	135	False	1	257	140
+nao	60_ou_mais	219	Cleveland	64	Female	asymptomatic	False	normal	122	False	2	303	130
+nao	60_ou_mais	489	Hungary	61	Male	asymptomatic	False	st-t abnormality	115	True	0	292	125
+sim	45_a_59	792	VA Long Beach	57	Male	asymptomatic	False	st-t abnormality	144	True	2	214	140
+sim	60_ou_mais	526	Hungary	60	Male	asymptomatic	False	normal	125	False	1	248	100
+sim	60_ou_mais	914	VA Long Beach	62	Male	asymptomatic	False	st-t abnormality	138	True	0	170	158
+sim	45_a_59	178	Cleveland	56	Male	asymptomatic	False	lv hypertrophy	105	True	2.1	184	132
+nao	45_a_59	760	VA Long Beach	59	Male	asymptomatic	False	st-t abnormality	131	True	1.5	247.22	154
+sim	45_a_59	24	Cleveland	58	Male	non-anginal	False	lv hypertrophy	173	False	3.2	224	132
+sim	ate_44	531	Hungary	39	Male	asymptomatic	False	normal	150	False	0	280	110
+nao	45_a_59	435	Hungary	53	Female	atypical angina	False	normal	127	False	0	468	113
+sim	60_ou_mais	138	Cleveland	62	Male	atypical angina	False	lv hypertrophy	103	False	1.4	281	120
+nao	ate_44	334	Hungary	39	Female	non-anginal	False	st-t abnormality	180	False	0	182	110
+sim	45_a_59	522	Hungary	55	Male	asymptomatic	False	normal	130	True	3	201	140
+sim	60_ou_mais	9	Cleveland	63	Male	asymptomatic	False	lv hypertrophy	147	False	1.4	254	130
+nao	45_a_59	649	Switzerland	55	Male	atypical angina	False	st-t abnormality	150	False	0.2	247.22	140
+sim	60_ou_mais	115	Cleveland	62	Female	non-anginal	False	normal	97	False	1.2	263	130
+sim	45_a_59	541	Hungary	50	Male	asymptomatic	False	normal	121	True	2	233	130
+sim	60_ou_mais	838	VA Long Beach	63	Male	asymptomatic	False	st-t abnormality	140	True	2	252	110
+nao	45_a_59	386	Hungary	46	Male	asymptomatic	False	st-t abnormality	140	True	1	238	110
+nao	45_a_59	235	Cleveland	54	Female	non-anginal	False	normal	163	False	0	201	160
+sim	45_a_59	516	Hungary	50	Female	non-anginal	False	normal	140	True	0	288	140
+sim	45_a_59	658	Switzerland	56	Male	asymptomatic	False	st-t abnormality	148	False	0	247.22	120
+sim	45_a_59	543	Hungary	52	Male	asymptomatic	False	normal	126	True	1.5	247.22	170
+nao	ate_44	310	Hungary	32	Male	atypical angina	False	normal	184	False	0	225	110
+sim	45_a_59	207	Cleveland	58	Male	asymptomatic	False	lv hypertrophy	130	True	3	259	128
+nao	45_a_59	484	Hungary	59	Male	non-anginal	False	normal	120	True	1	318	130
+sim	ate_44	110	Cleveland	39	Male	asymptomatic	False	normal	140	False	1.2	219	118
+sim	45_a_59	672	Switzerland	59	Male	asymptomatic	False	normal	115	False	0	247.22	120
+sim	45_a_59	623	Switzerland	50	Female	asymptomatic	False	normal	110	False	0	247.22	160
+sim	45_a_59	552	Hungary	57	Male	asymptomatic	False	normal	92	True	3	255	150
+sim	60_ou_mais	821	VA Long Beach	68	Male	non-anginal	True	normal	132	False	0	195	150
+nao	45_a_59	132	Cleveland	51	Male	non-anginal	False	normal	154	True	0	227	94
+nao	ate_44	94	Cleveland	44	Female	non-anginal	False	normal	175	False	0.6	141	108
+nao	45_a_59	457	Hungary	54	Male	non-anginal	False	normal	137	False	0	217	120
+nao	60_ou_mais	93	Cleveland	62	Male	non-anginal	False	normal	146	False	1.8	231	130
+sim	60_ou_mais	66	Cleveland	60	Male	asymptomatic	False	lv hypertrophy	142	True	2.8	282	145
+nao	45_a_59	416	Hungary	50	Male	atypical angina	False	normal	170	False	0	216	140
+nao	ate_44	4	Cleveland	37	Male	non-anginal	False	normal	187	False	3.5	250	130
+sim	ate_44	266	Cleveland	42	Male	asymptomatic	False	normal	125	True	1.8	315	136
+nao	45_a_59	465	Hungary	55	Male	atypical angina	False	normal	155	False	0	326	145
+sim	ate_44	584	Hungary	43	Male	asymptomatic	False	normal	135	True	2	288	140
+nao	60_ou_mais	856	VA Long Beach	62	Male	non-anginal	False	lv hypertrophy	86	False	0	220	120
+sim	45_a_59	591	Hungary	50	Male	asymptomatic	False	st-t abnormality	125	True	2.5	341	140
+nao	ate_44	363	Hungary	43	Female	typical angina	False	normal	142	False	0	223	100
+sim	45_a_59	128	Cleveland	54	Male	asymptomatic	False	normal	126	True	2.8	239	110
+sim	60_ou_mais	194	Cleveland	62	Female	asymptomatic	True	normal	106	False	1.9	294	138
+nao	45_a_59	220	Cleveland	59	Male	asymptomatic	False	lv hypertrophy	182	False	0	271	138
+sim	60_ou_mais	681	Switzerland	61	Male	non-anginal	False	st-t abnormality	70	False	0	247.22	200
+nao	ate_44	242	Cleveland	41	Female	atypical angina	False	normal	163	False	0	306	126
+nao	45_a_59	393	Hungary	47	Male	asymptomatic	True	normal	125	True	0	276	140
+nao	45_a_59	462	Hungary	55	Female	atypical angina	False	lv hypertrophy	150	False	0	394	130
+nao	45_a_59	117	Cleveland	58	Male	non-anginal	True	lv hypertrophy	165	False	0	211	140
+nao	ate_44	327	Hungary	37	Male	atypical angina	False	st-t abnormality	98	False	0	283	130
+nao	45_a_59	441	Hungary	53	Male	asymptomatic	False	st-t abnormality	112	True	3	260	124
+nao	45_a_59	472	Hungary	56	Male	non-anginal	False	normal	114	False	0	247.22	130
+sim	45_a_59	232	Cleveland	55	Female	asymptomatic	False	st-t abnormality	117	True	3.4	327	180
+sim	60_ou_mais	689	Switzerland	61	Male	asymptomatic	True	st-t abnormality	145	False	1	247.22	160
+sim	45_a_59	547	Hungary	54	Male	asymptomatic	True	normal	125	True	1	603	130
+nao	ate_44	331	Hungary	38	Female	atypical angina	False	normal	129	False	0	275	120
+nao	45_a_59	379	Hungary	45	Male	non-anginal	False	normal	110	False	0	247.22	135
+sim	45_a_59	899	VA Long Beach	58	Male	asymptomatic	True	lv hypertrophy	113	True	1	256	160
+nao	ate_44	366	Hungary	43	Female	atypical angina	False	st-t abnormality	176	False	0	249	120
+sim	45_a_59	590	Hungary	50	Male	asymptomatic	False	st-t abnormality	140	True	5	231	140
+nao	45_a_59	88	Cleveland	53	Female	non-anginal	False	lv hypertrophy	115	False	0	216	128
+nao	ate_44	372	Hungary	44	Male	atypical angina	False	normal	142	False	1	184	120
+sim	60_ou_mais	246	Cleveland	67	Male	asymptomatic	False	normal	71	False	1	237	120
+sim	60_ou_mais	795	VA Long Beach	72	Male	non-anginal	False	normal	102	True	1	214	120
+nao	ate_44	329	Hungary	37	Male	asymptomatic	False	normal	168	False	0	223	120
+sim	45_a_59	515	Hungary	49	Male	asymptomatic	False	normal	170	False	0	206	130
+sim	45_a_59	837	VA Long Beach	55	Male	asymptomatic	True	st-t abnormality	102	False	0	186	116
+sim	60_ou_mais	702	Switzerland	64	Female	asymptomatic	False	normal	140	True	1	247.22	200
+nao	ate_44	324	Hungary	37	Female	atypical angina	False	normal	130	False	0	260	120
+nao	45_a_59	434	Hungary	52	Male	non-anginal	False	st-t abnormality	170	False	0	259	140
+nao	ate_44	340	Hungary	39	Male	non-anginal	False	normal	170	False	0	339	120
+sim	ate_44	585	Hungary	44	Male	asymptomatic	False	normal	135	False	0	491	135
+sim	45_a_59	595	Hungary	56	Male	asymptomatic	True	normal	150	True	3	342	155
+sim	ate_44	75	Cleveland	44	Male	asymptomatic	False	lv hypertrophy	177	False	0	197	110
+sim	60_ou_mais	581	Hungary	65	Male	asymptomatic	True	normal	112	True	2	263	170
+sim	45_a_59	634	Switzerland	52	Male	asymptomatic	False	normal	120	False	0	247.22	130
+sim	45_a_59	851	VA Long Beach	48	Male	non-anginal	True	st-t abnormality	162	False	0	220	132
+nao	45_a_59	89	Cleveland	53	Female	asymptomatic	False	lv hypertrophy	160	False	0	234	138
+nao	45_a_59	409	Hungary	49	Male	atypical angina	False	normal	174	False	0	253	100
+sim	60_ou_mais	701	Switzerland	63	Male	asymptomatic	False	normal	98	True	0	247.22	185
+nao	ate_44	309	Hungary	32	Female	atypical angina	False	normal	165	False	0	198	105
+sim	ate_44	533	Hungary	43	Male	typical angina	False	st-t abnormality	155	False	0	291	120
+nao	45_a_59	218	Cleveland	46	Female	asymptomatic	False	lv hypertrophy	152	True	0	243	138
+sim	ate_44	504	Hungary	43	Male	asymptomatic	False	normal	130	True	2	247	150
+sim	45_a_59	621	Switzerland	47	Male	asymptomatic	False	normal	124	True	0	247.22	160
+sim	45_a_59	182	Cleveland	56	Female	asymptomatic	False	lv hypertrophy	150	True	1.9	409	134
+nao	45_a_59	15	Cleveland	52	Male	non-anginal	True	normal	162	False	0.5	199	172
+sim	45_a_59	627	Switzerland	51	Female	asymptomatic	False	normal	127	True	1.5	247.22	120
+sim	60_ou_mais	294	Cleveland	63	Male	asymptomatic	False	lv hypertrophy	144	True	4	187	140
+nao	45_a_59	486	Hungary	59	Male	asymptomatic	False	normal	140	False	0	247.22	140
+sim	60_ou_mais	190	Cleveland	69	Male	non-anginal	False	lv hypertrophy	146	False	2	254	140
+sim	60_ou_mais	727	VA Long Beach	65	Male	asymptomatic	True	st-t abnormality	105	True	0	236	150
+sim	60_ou_mais	33	Cleveland	64	Male	non-anginal	False	normal	158	False	0	335	140
+sim	45_a_59	724	VA Long Beach	55	Male	asymptomatic	False	st-t abnormality	149	True	2.5	228	142
+sim	ate_44	529	Hungary	32	Male	asymptomatic	False	normal	130	False	0	529	118
+nao	ate_44	183	Cleveland	42	Male	typical angina	False	lv hypertrophy	178	False	0.8	244	148
+sim	45_a_59	587	Hungary	47	Male	asymptomatic	False	st-t abnormality	158	True	3	291	160
+nao	60_ou_mais	861	VA Long Beach	75	Male	asymptomatic	True	normal	112	True	2	310	160
+sim	ate_44	602	Switzerland	38	Female	asymptomatic	False	normal	166	False	2.8	247.22	105
+sim	45_a_59	827	VA Long Beach	50	Male	asymptomatic	False	lv hypertrophy	120	True	1	349	144
+sim	45_a_59	738	VA Long Beach	46	Male	asymptomatic	False	normal	125	True	2	236	110
+nao	45_a_59	429	Hungary	52	Female	non-anginal	False	normal	139	False	0	272	125
+sim	45_a_59	510	Hungary	48	Male	asymptomatic	True	normal	110	False	0	263	106
+sim	45_a_59	579	Hungary	59	Male	asymptomatic	False	normal	125	False	0	247.22	130
+sim	60_ou_mais	188	Cleveland	66	Male	atypical angina	False	normal	120	True	0	246	160
+nao	60_ou_mais	197	Cleveland	69	Male	typical angina	True	lv hypertrophy	131	False	0.1	234	160
+sim	45_a_59	566	Hungary	52	Male	asymptomatic	False	normal	110	True	1	298	130
+nao	45_a_59	418	Hungary	50	Male	asymptomatic	False	normal	135	False	0	129	140
+nao	45_a_59	391	Hungary	47	Male	typical angina	False	normal	150	False	0	249	110
+nao	45_a_59	426	Hungary	51	Male	asymptomatic	False	normal	100	False	0	179	130
+sim	45_a_59	754	VA Long Beach	55	Male	non-anginal	False	normal	155	False	1.5	247.22	132.264
+nao	45_a_59	167	Cleveland	52	Male	non-anginal	False	normal	169	False	0	223	138
+nao	45_a_59	103	Cleveland	57	Female	asymptomatic	False	lv hypertrophy	159	False	0	303	128
+sim	45_a_59	97	Cleveland	59	Male	asymptomatic	False	lv hypertrophy	142	True	1.2	239	110
+nao	45_a_59	474	Hungary	56	Male	asymptomatic	False	normal	140	False	0	85	120
+sim	45_a_59	544	Hungary	53	Male	asymptomatic	False	normal	116	True	0	246	120
+nao	45_a_59	431	Hungary	52	Male	atypical angina	False	normal	118	False	0	284	120
+sim	45_a_59	540	Hungary	48	Male	asymptomatic	False	normal	99	True	2	355	160
+nao	60_ou_mais	849	VA Long Beach	61	Female	atypical angina	True	normal	120	True	0	298	140
+nao	45_a_59	639	Switzerland	53	Male	atypical angina	False	st-t abnormality	120	False	0.7	247.22	130
+sim	45_a_59	46	Cleveland	58	Male	non-anginal	False	lv hypertrophy	165	False	2.5	230	112
+sim	60_ou_mais	686	Switzerland	61	Male	asymptomatic	False	normal	77	False	2.5	247.22	130
+sim	45_a_59	580	Hungary	59	Male	asymptomatic	True	lv hypertrophy	119	True	0	264	140
+sim	60_ou_mais	74	Cleveland	65	Male	asymptomatic	False	lv hypertrophy	158	False	0.6	248	110
+nao	ate_44	345	Hungary	40	Male	atypical angina	False	normal	172	False	0	289	140
+nao	45_a_59	482	Hungary	59	Female	atypical angina	False	normal	124	False	1	188	130
+sim	45_a_59	508	Hungary	47	Male	non-anginal	False	normal	145	True	1	193	140
+nao	45_a_59	68	Cleveland	54	Male	non-anginal	False	lv hypertrophy	165	False	1.6	232	150
+sim	ate_44	37	Cleveland	43	Male	asymptomatic	False	lv hypertrophy	120	True	2.5	177	120
+nao	ate_44	322	Hungary	36	Male	non-anginal	False	normal	178	False	0	209	130
+nao	ate_44	339	Hungary	39	Male	atypical angina	False	normal	106	False	0	241	190
+sim	45_a_59	268	Cleveland	59	Male	non-anginal	True	normal	134	False	2.2	218	126
+nao	45_a_59	254	Cleveland	51	Female	non-anginal	False	lv hypertrophy	157	False	0.6	295	120
+nao	ate_44	337	Hungary	39	Male	atypical angina	False	normal	145	False	0	204	120
+nao	45_a_59	47	Cleveland	51	Male	non-anginal	False	normal	123	False	0.6	175	110
+nao	ate_44	368	Hungary	43	Female	atypical angina	False	normal	154	False	0	186	150
+sim	60_ou_mais	32	Cleveland	60	Male	asymptomatic	True	normal	160	True	1.4	230	117
+sim	60_ou_mais	84	Cleveland	68	Male	non-anginal	True	lv hypertrophy	150	True	1.6	274	180
+sim	60_ou_mais	196	Cleveland	67	Male	asymptomatic	False	lv hypertrophy	125	True	0.9	299	100
+nao	ate_44	369	Hungary	43	Female	non-anginal	False	normal	175	False	0	247.22	150
+sim	60_ou_mais	675	Switzerland	60	Male	non-anginal	False	normal	143	False	2.4	247.22	115
+sim	60_ou_mais	185	Cleveland	60	Female	asymptomatic	False	lv hypertrophy	161	False	0	305	158
+nao	ate_44	5	Cleveland	41	Female	atypical angina	False	lv hypertrophy	172	False	1.4	204	130
+nao	ate_44	317	Hungary	35	Female	asymptomatic	False	normal	150	False	0	167	140
+nao	45_a_59	60	Cleveland	51	Male	typical angina	False	lv hypertrophy	125	True	1.4	213	125
+nao	45_a_59	653	Switzerland	56	Male	non-anginal	False	normal	97	False	0	247.22	120
+sim	45_a_59	839	VA Long Beach	59	Male	asymptomatic	False	normal	135	True	2.5	222	125
+sim	60_ou_mais	676	Switzerland	60	Male	asymptomatic	False	normal	110	False	0.1	247.22	125
+sim	45_a_59	56	Cleveland	54	Male	asymptomatic	False	lv hypertrophy	109	True	2.2	266	124
+nao	ate_44	332	Hungary	38	Male	atypical angina	False	normal	150	False	0	297	140
+sim	60_ou_mais	709	Switzerland	66	Female	asymptomatic	False	normal	90	False	0	247.22	155
+sim	60_ou_mais	698	Switzerland	63	Male	asymptomatic	False	lv hypertrophy	149	False	2	247.22	140
+sim	45_a_59	631	Switzerland	51	Male	asymptomatic	False	st-t abnormality	163	False	0	247.22	130
+sim	60_ou_mais	122	Cleveland	63	Female	asymptomatic	False	lv hypertrophy	154	False	4	407	150
+sim	60_ou_mais	752	VA Long Beach	77	Male	asymptomatic	False	st-t abnormality	110	True	2	171	124
+sim	45_a_59	783	VA Long Beach	57	Male	asymptomatic	False	st-t abnormality	148	True	2	311	130
+sim	60_ou_mais	712	Switzerland	68	Male	asymptomatic	False	st-t abnormality	120	True	0	247.22	135
+nao	45_a_59	417	Hungary	50	Male	atypical angina	False	st-t abnormality	116	False	0	209	170
+sim	45_a_59	507	Hungary	46	Male	asymptomatic	False	normal	125	True	1	277	120
+sim	45_a_59	655	Switzerland	56	Male	non-anginal	False	st-t abnormality	99	False	0	247.22	155
+nao	60_ou_mais	160	Cleveland	68	Male	non-anginal	False	normal	151	False	1	277	118
+sim	60_ou_mais	582	Hungary	66	Male	asymptomatic	False	normal	94	True	1	247.22	140
+nao	45_a_59	442	Hungary	53	Male	asymptomatic	False	normal	148	False	0	182	130
+nao	45_a_59	438	Hungary	53	Male	atypical angina	False	normal	132	False	0	247.22	120
+sim	60_ou_mais	697	Switzerland	63	Male	asymptomatic	False	normal	109	False	-0.9	247.22	100
+sim	45_a_59	589	Hungary	49	Male	asymptomatic	False	normal	122	False	2	222	150
+sim	60_ou_mais	761	VA Long Beach	61	Male	non-anginal	False	normal	80	True	0	247.22	120
+nao	ate_44	306	Hungary	29	Male	atypical angina	False	normal	170	False	0	247.22	140
+nao	60_ou_mais	825	VA Long Beach	64	Male	asymptomatic	False	st-t abnormality	128	False	0.5	223	130
+sim	45_a_59	577	Hungary	56	Male	asymptomatic	False	st-t abnormality	122	True	2	388	170
+nao	45_a_59	282	Cleveland	47	Male	non-anginal	False	normal	179	False	0	253	130
+sim	60_ou_mais	225	Cleveland	63	Female	asymptomatic	False	normal	169	True	1.8	269	108
+nao	ate_44	179	Cleveland	43	Male	non-anginal	False	normal	162	False	1.9	315	130
+sim	60_ou_mais	852	VA Long Beach	61	Male	typical angina	True	st-t abnormality	100	False	1.5	200	142
+sim	45_a_59	749	VA Long Beach	56	Male	asymptomatic	False	normal	120	True	1.5	100	120
+nao	45_a_59	34	Cleveland	59	Male	asymptomatic	False	normal	161	False	0.5	234	135
+nao	45_a_59	453	Hungary	54	Male	atypical angina	False	normal	154	False	0	238	120
+sim	60_ou_mais	909	VA Long Beach	74	Male	asymptomatic	False	normal	112	True	1.5	310	155
+sim	60_ou_mais	690	Switzerland	62	Female	typical angina	False	normal	143	False	0	247.22	140
+sim	45_a_59	65	Cleveland	54	Male	asymptomatic	False	normal	113	False	1.4	188	120
+nao	45_a_59	243	Cleveland	49	Female	asymptomatic	False	normal	163	False	0	269	130
+sim	60_ou_mais	7	Cleveland	62	Female	asymptomatic	False	lv hypertrophy	160	False	3.6	268	140
+nao	45_a_59	476	Hungary	57	Female	asymptomatic	False	st-t abnormality	126	True	0.8	347	180
+sim	45_a_59	551	Hungary	56	Male	asymptomatic	True	normal	125	True	1	213	150
+nao	ate_44	118	Cleveland	35	Female	asymptomatic	False	normal	182	False	1.4	183	138
+nao	45_a_59	768	VA Long Beach	51	Male	asymptomatic	False	normal	107	False	0	247.22	128
+nao	ate_44	359	Hungary	42	Male	atypical angina	False	normal	136	False	0	268	150
+nao	45_a_59	198	Cleveland	45	Female	asymptomatic	False	lv hypertrophy	152	True	0.2	236	138
+nao	45_a_59	455	Hungary	54	Male	atypical angina	False	st-t abnormality	130	False	1	195	160
+nao	45_a_59	458	Hungary	54	Male	non-anginal	False	normal	122	False	0	247.22	150
+sim	45_a_59	625	Switzerland	50	Male	asymptomatic	False	st-t abnormality	156	True	0	247.22	120
+sim	45_a_59	633	Switzerland	51	Male	asymptomatic	False	normal	126	False	2.2	247.22	95
+nao	ate_44	328	Hungary	37	Male	non-anginal	False	normal	150	False	0	194	130
+sim	60_ou_mais	719	Switzerland	73	Female	non-anginal	False	st-t abnormality	121	False	0	247.22	160
+nao	ate_44	54	Cleveland	44	Male	atypical angina	False	lv hypertrophy	188	False	0	219	130
+nao	45_a_59	166	Cleveland	57	Male	asymptomatic	False	normal	168	True	0	207	132
+sim	60_ou_mais	125	Cleveland	65	Male	typical angina	True	lv hypertrophy	174	False	1.4	282	138
+sim	45_a_59	571	Hungary	54	Male	asymptomatic	False	normal	105	False	1.5	216	140
+sim	60_ou_mais	72	Cleveland	67	Male	asymptomatic	True	normal	163	False	0.2	254	125
+nao	45_a_59	203	Cleveland	57	Male	non-anginal	True	normal	173	False	0.2	126	150
+sim	60_ou_mais	898	VA Long Beach	64	Male	asymptomatic	True	lv hypertrophy	130	False	0	258	130
+sim	45_a_59	534	Hungary	45	Male	asymptomatic	False	st-t abnormality	130	True	1	219	130
+sim	60_ou_mais	680	Switzerland	60	Male	asymptomatic	False	normal	149	False	0.4	247.22	160
+sim	45_a_59	636	Switzerland	52	Male	asymptomatic	False	normal	122	True	1	247.22	165
+nao	ate_44	323	Hungary	36	Male	non-anginal	False	normal	172	False	0	160	150
+nao	ate_44	346	Hungary	40	Male	non-anginal	False	normal	138	False	0	215	130
+sim	ate_44	169	Cleveland	35	Male	asymptomatic	False	lv hypertrophy	156	True	0	282	126
+nao	ate_44	335	Hungary	39	Male	atypical angina	False	st-t abnormality	146	False	2	247.22	120
+nao	60_ou_mais	740	VA Long Beach	60	Male	asymptomatic	False	st-t abnormality	118	True	0	247.22	152
+nao	60_ou_mais	736	VA Long Beach	62	Male	asymptomatic	False	st-t abnormality	86	False	0	220	120
+sim	45_a_59	620	Switzerland	47	Male	asymptomatic	False	st-t abnormality	149	False	2.1	247.22	110
+nao	ate_44	316	Hungary	35	Female	typical angina	False	st-t abnormality	185	False	0	160	120
+sim	ate_44	557	Hungary	44	Male	atypical angina	False	normal	150	True	3	288	150
+sim	60_ou_mais	109	Cleveland	61	Male	asymptomatic	False	normal	140	True	3.6	260	120
+nao	60_ou_mais	91	Cleveland	66	Male	asymptomatic	False	lv hypertrophy	151	False	0.4	302	120
+sim	45_a_59	869	VA Long Beach	57	Male	asymptomatic	True	st-t abnormality	160	True	2	270	144
+sim	45_a_59	915	VA Long Beach	46	Male	asymptomatic	False	normal	126	False	0	310	134
+sim	60_ou_mais	878	VA Long Beach	72	Male	asymptomatic	True	lv hypertrophy	130	False	1.5	247.22	160
+sim	45_a_59	538	Hungary	48	Male	asymptomatic	False	normal	102	True	3	193	160
+nao	45_a_59	388	Hungary	46	Male	asymptomatic	False	st-t abnormality	120	False	0	280	180
+nao	45_a_59	44	Cleveland	59	Male	non-anginal	True	normal	157	False	1.6	212	150
+sim	45_a_59	618	Switzerland	47	Male	non-anginal	False	normal	120	True	0	247.22	110
+nao	45_a_59	395	Hungary	48	Female	atypical angina	True	st-t abnormality	148	False	0	247.22	120
+nao	45_a_59	481	Hungary	58	Male	asymptomatic	False	normal	100	False	0	222	135
+nao	60_ou_mais	95	Cleveland	63	Female	non-anginal	False	lv hypertrophy	172	False	0	252	135
+sim	60_ou_mais	67	Cleveland	60	Male	non-anginal	False	lv hypertrophy	155	False	3	185	140
+nao	45_a_59	392	Hungary	47	Male	atypical angina	False	normal	174	False	0	263	160
+nao	45_a_59	645	Switzerland	53	Male	asymptomatic	False	normal	141	True	2	247.22	80
+sim	60_ou_mais	813	VA Long Beach	67	Male	asymptomatic	True	normal	150	False	1.5	247.22	120
+sim	45_a_59	668	Switzerland	58	Male	asymptomatic	False	st-t abnormality	100	True	1	247.22	130
+nao	ate_44	314	Hungary	34	Male	atypical angina	False	st-t abnormality	168	False	0	214	150
+nao	ate_44	360	Hungary	42	Male	non-anginal	False	normal	152	True	1.5	228	120
+nao	ate_44	312	Hungary	33	Male	non-anginal	False	normal	185	False	0	298	120
+nao	45_a_59	384	Hungary	46	Male	non-anginal	False	normal	150	False	0	230	120
+sim	60_ou_mais	721	VA Long Beach	63	Male	asymptomatic	False	st-t abnormality	112	True	3	260	140
+nao	45_a_59	475	Hungary	57	Female	typical angina	False	normal	98	False	1	308	130
+sim	45_a_59	107	Cleveland	59	Male	asymptomatic	False	normal	162	True	0	177	140
+nao	45_a_59	450	Hungary	54	Female	atypical angina	False	normal	130	False	0	312	160
+nao	45_a_59	456	Hungary	54	Male	atypical angina	False	normal	175	False	0	305	160
+nao	ate_44	83	Cleveland	39	Male	non-anginal	False	lv hypertrophy	182	False	0	321	140
+sim	60_ou_mais	713	Switzerland	68	Male	asymptomatic	False	normal	136	False	1.8	247.22	145
+nao	ate_44	221	Cleveland	41	Female	non-anginal	False	lv hypertrophy	172	True	0	268	112
+sim	45_a_59	236	Cleveland	54	Male	asymptomatic	False	lv hypertrophy	116	True	3.2	286	122
+nao	60_ou_mais	488	Hungary	61	Female	asymptomatic	False	st-t abnormality	120	True	1	294	130
+sim	ate_44	499	Hungary	38	Male	asymptomatic	False	normal	170	False	0	282	120
+nao	60_ou_mais	234	Cleveland	74	Female	atypical angina	False	lv hypertrophy	121	True	0.2	269	120
+sim	60_ou_mais	753	VA Long Beach	63	Male	asymptomatic	True	normal	105	True	1	230	160
+sim	60_ou_mais	799	VA Long Beach	60	Male	asymptomatic	False	normal	110	True	2.5	216	142
+sim	45_a_59	206	Cleveland	45	Male	asymptomatic	False	lv hypertrophy	147	True	0	309	142
+sim	60_ou_mais	809	VA Long Beach	62	Male	asymptomatic	True	normal	112	True	3	210	158
+nao	45_a_59	177	Cleveland	52	Male	asymptomatic	True	normal	147	False	0.1	233	108
+nao	45_a_59	414	Hungary	50	Female	asymptomatic	False	normal	110	True	1	328	120
+sim	45_a_59	17	Cleveland	48	Male	atypical angina	False	normal	168	False	1	229	110
+sim	ate_44	609	Switzerland	41	Male	asymptomatic	False	normal	176	False	1.6	247.22	125
+nao	ate_44	270	Cleveland	42	Male	non-anginal	False	normal	150	False	0	180	130
+sim	60_ou_mais	743	VA Long Beach	63	Male	non-anginal	False	st-t abnormality	111	True	0	247.22	130
+sim	60_ou_mais	897	VA Long Beach	61	Male	asymptomatic	True	lv hypertrophy	150	True	2	287	190
+nao	45_a_59	774	VA Long Beach	56	Male	atypical angina	True	normal	161	False	2	224	124
+nao	45_a_59	439	Hungary	53	Male	atypical angina	False	normal	162	False	0	320	140
+sim	60_ou_mais	687	Switzerland	61	Male	asymptomatic	False	normal	105	True	0	247.22	150
+nao	45_a_59	50	Cleveland	53	Male	non-anginal	True	lv hypertrophy	152	False	1.2	197	130
+nao	ate_44	347	Hungary	40	Male	non-anginal	False	normal	167	False	0	281	130
+sim	60_ou_mais	710	Switzerland	66	Male	asymptomatic	False	normal	108	True	2	247.22	150
+nao	45_a_59	383	Hungary	46	Male	atypical angina	False	normal	165	True	0	275	140
+sim	45_a_59	281	Cleveland	57	Male	asymptomatic	False	normal	143	True	3	335	110
+sim	60_ou_mais	717	Switzerland	70	Male	asymptomatic	True	normal	157	True	2	247.22	140
+nao	45_a_59	436	Hungary	53	Female	atypical angina	False	normal	142	True	2	216	140
+sim	45_a_59	732	VA Long Beach	59	Male	asymptomatic	False	st-t abnormality	117	True	1	247.22	140
+sim	60_ou_mais	25	Cleveland	60	Male	asymptomatic	False	lv hypertrophy	132	True	2.4	206	130
+nao	ate_44	42	Cleveland	40	Male	typical angina	False	normal	178	True	1.4	199	140
+nao	60_ou_mais	71	Cleveland	65	Female	non-anginal	False	normal	148	False	0.8	269	155
+nao	45_a_59	78	Cleveland	51	Female	non-anginal	False	lv hypertrophy	142	False	1.5	308	140
+sim	60_ou_mais	872	VA Long Beach	71	Male	asymptomatic	False	st-t abnormality	115	True	0	221	130
+nao	45_a_59	149	Cleveland	45	Male	atypical angina	False	lv hypertrophy	170	False	0	308	128
+sim	60_ou_mais	695	Switzerland	62	Male	asymptomatic	False	normal	72	True	-0.5	247.22	115
+sim	45_a_59	517	Hungary	50	Male	asymptomatic	False	normal	150	False	0	264	145
+nao	ate_44	364	Hungary	43	Female	atypical angina	False	normal	165	False	0	201	120
+nao	45_a_59	380	Hungary	45	Male	asymptomatic	False	normal	140	False	0	225	120
+nao	ate_44	325	Hungary	37	Female	non-anginal	False	normal	142	False	0	211	130
+nao	45_a_59	79	Cleveland	48	Male	atypical angina	False	lv hypertrophy	180	False	0.2	245	130
+sim	60_ou_mais	2	Cleveland	67	Male	asymptomatic	False	lv hypertrophy	108	True	1.5	286	160
+nao	45_a_59	471	Hungary	56	Male	atypical angina	False	normal	100	False	0	184	130
+sim	45_a_59	775	VA Long Beach	53	Male	asymptomatic	False	normal	106	False	0	247.22	126
+nao	60_ou_mais	725	VA Long Beach	66	Male	non-anginal	True	lv hypertrophy	99	True	1.3	213	110
+sim	45_a_59	665	Switzerland	57	Male	asymptomatic	False	normal	98	True	2	247.22	160
+sim	45_a_59	562	Hungary	49	Male	asymptomatic	False	normal	120	True	1	341	130
+nao	60_ou_mais	21	Cleveland	64	Male	typical angina	False	lv hypertrophy	144	True	1.8	211	110
+sim	45_a_59	654	Switzerland	56	Male	non-anginal	False	normal	98	False	-2	247.22	125
+sim	45_a_59	788	VA Long Beach	58	Male	asymptomatic	False	lv hypertrophy	106	True	1.5	247.22	120
+nao	ate_44	355	Hungary	41	Male	asymptomatic	False	normal	142	False	0	250	112
+sim	45_a_59	797	VA Long Beach	49	Male	typical angina	False	st-t abnormality	145	False	3	247.22	130
+sim	ate_44	498	Hungary	38	Male	asymptomatic	False	normal	166	False	0	196	110
+sim	ate_44	532	Hungary	40	Female	asymptomatic	False	normal	130	False	2	392	150
+nao	45_a_59	151	Cleveland	52	Male	typical angina	True	normal	178	False	1.2	298	152
+sim	ate_44	613	Switzerland	43	Male	asymptomatic	False	normal	145	True	2	247.22	115
+nao	45_a_59	415	Hungary	50	Male	atypical angina	False	normal	160	False	0	168	120
+nao	ate_44	319	Hungary	35	Male	atypical angina	False	normal	168	False	0	264	150
+nao	ate_44	604	Switzerland	38	Male	non-anginal	False	normal	179	False	-1.1	247.22	100
+sim	45_a_59	794	VA Long Beach	54	Male	asymptomatic	False	normal	140	True	3	220	136
+sim	60_ou_mais	679	Switzerland	60	Male	asymptomatic	False	st-t abnormality	99	True	0.5	247.22	160
+sim	ate_44	598	Switzerland	32	Male	typical angina	False	normal	127	False	0.7	247.22	95
+nao	60_ou_mais	707	Switzerland	65	Male	asymptomatic	False	normal	154	False	1	247.22	155
+nao	ate_44	304	Cleveland	28	Male	atypical angina	False	lv hypertrophy	185	False	0	132	130
+sim	45_a_59	548	Hungary	54	Male	asymptomatic	False	normal	118	True	0	247.22	140
+nao	ate_44	261	Cleveland	44	Female	non-anginal	False	normal	149	False	0.3	242	118
+nao	45_a_59	867	VA Long Beach	59	Male	asymptomatic	False	normal	154	True	2	274	140
+nao	45_a_59	905	VA Long Beach	57	Male	asymptomatic	False	st-t abnormality	96	True	1	207	130
+nao	45_a_59	290	Cleveland	56	Male	atypical angina	False	normal	169	False	0	240	120
+nao	45_a_59	466	Hungary	55	Male	non-anginal	False	normal	160	False	0	277	110
+sim	60_ou_mais	782	VA Long Beach	61	Male	asymptomatic	False	normal	108	True	2	247.22	110
+nao	45_a_59	449	Hungary	54	Female	atypical angina	False	normal	130	False	0	230	150
+sim	45_a_59	576	Hungary	56	Male	asymptomatic	False	st-t abnormality	124	True	1.5	230	150
+sim	45_a_59	663	Switzerland	57	Male	asymptomatic	False	normal	120	True	2	247.22	140
+sim	60_ou_mais	210	Cleveland	62	Female	asymptomatic	False	normal	154	True	1.4	244	150
+sim	ate_44	501	Hungary	40	Male	asymptomatic	False	normal	152	True	1	466	120
+nao	ate_44	35	Cleveland	44	Male	non-anginal	False	normal	179	True	0.4	233	130
+sim	ate_44	269	Cleveland	40	Male	asymptomatic	False	normal	181	False	0	223	152
+sim	60_ou_mais	807	VA Long Beach	69	Male	asymptomatic	False	st-t abnormality	140	True	2	208	140
+nao	60_ou_mais	272	Cleveland	66	Male	asymptomatic	False	lv hypertrophy	138	False	2.3	228	160
+sim	ate_44	500	Hungary	38	Male	asymptomatic	False	normal	134	True	2.5	117	92
+sim	ate_44	493	Hungary	33	Female	asymptomatic	False	normal	150	True	1	246	100
+nao	45_a_59	844	VA Long Beach	57	Male	asymptomatic	False	lv hypertrophy	100	False	0	197	110
+sim	45_a_59	273	Cleveland	46	Male	asymptomatic	False	normal	120	True	1.8	311	140
+sim	45_a_59	628	Switzerland	51	Male	asymptomatic	False	normal	92	False	0	247.22	110
+sim	60_ou_mais	766	VA Long Beach	63	Male	asymptomatic	False	normal	84	True	0	247.22	136
+nao	60_ou_mais	204	Cleveland	64	Female	non-anginal	False	normal	133	False	0.2	313	140
+sim	45_a_59	624	Switzerland	50	Male	asymptomatic	False	normal	120	True	0.5	247.22	115
+sim	45_a_59	518	Hungary	51	Female	asymptomatic	False	normal	150	True	1	303	160
+nao	ate_44	353	Hungary	41	Male	atypical angina	False	normal	170	False	0	295	120
+sim	45_a_59	511	Hungary	48	Male	asymptomatic	False	normal	115	False	2	260	120
+sim	45_a_59	567	Hungary	52	Male	asymptomatic	False	normal	124	True	2	404	140
+sim	45_a_59	260	Cleveland	57	Male	atypical angina	False	normal	141	False	0.3	261	124
+nao	45_a_59	911	VA Long Beach	51	Female	asymptomatic	True	lv hypertrophy	96	False	1	258	114
+sim	45_a_59	596	Hungary	58	Female	atypical angina	False	normal	110	True	1	393	180
+nao	45_a_59	428	Hungary	52	Female	atypical angina	False	normal	140	False	0	247.22	140
+sim	45_a_59	554	Hungary	58	Male	asymptomatic	False	normal	140	True	2	263	130
+nao	ate_44	129	Cleveland	44	Male	atypical angina	False	normal	170	False	0	220	120
+sim	45_a_59	124	Cleveland	55	Male	asymptomatic	False	normal	111	True	5.6	217	140
+nao	ate_44	354	Hungary	41	Male	atypical angina	False	normal	144	False	0	269	125
+sim	60_ou_mais	699	Switzerland	63	Male	asymptomatic	False	normal	86	True	2	247.22	150
+nao	60_ou_mais	153	Cleveland	67	Female	non-anginal	False	lv hypertrophy	160	False	1.6	564	115
+sim	45_a_59	741	VA Long Beach	58	Male	asymptomatic	False	normal	124	False	1	247.22	116
+sim	ate_44	599	Switzerland	34	Male	asymptomatic	False	normal	154	False	0.2	247.22	115
+nao	45_a_59	106	Cleveland	54	Male	atypical angina	False	normal	156	False	0	309	108
+nao	45_a_59	381	Hungary	45	Male	asymptomatic	False	normal	144	False	0	224	140
+nao	60_ou_mais	487	Hungary	60	Male	non-anginal	False	lv hypertrophy	135	False	0	246	120
+nao	ate_44	373	Hungary	44	Male	atypical angina	False	normal	135	False	0	215	130
+sim	60_ou_mais	912	VA Long Beach	62	Male	asymptomatic	True	st-t abnormality	108	True	3	254	160
+nao	45_a_59	376	Hungary	45	Female	atypical angina	False	normal	180	False	0	247.22	180
+nao	45_a_59	401	Hungary	48	Male	atypical angina	False	normal	100	False	0	247.22	100
+sim	60_ou_mais	746	VA Long Beach	69	Male	asymptomatic	True	st-t abnormality	129	False	1	247.22	130
+nao	60_ou_mais	250	Cleveland	62	Male	atypical angina	True	lv hypertrophy	140	False	0	208	128
+nao	ate_44	284	Cleveland	35	Male	atypical angina	False	normal	174	False	0	192	122
+sim	45_a_59	642	Switzerland	53	Male	asymptomatic	False	normal	120	False	0	247.22	120
+nao	ate_44	361	Hungary	42	Male	non-anginal	False	normal	146	False	0	147	160
+sim	45_a_59	108	Cleveland	57	Male	non-anginal	False	lv hypertrophy	150	False	0.4	229	128
+sim	60_ou_mais	691	Switzerland	62	Female	asymptomatic	False	st-t abnormality	123	True	1.7	247.22	120
+sim	60_ou_mais	678	Switzerland	60	Male	asymptomatic	False	normal	63	True	0.5	247.22	135
+sim	60_ou_mais	877	VA Long Beach	64	Male	asymptomatic	False	st-t abnormality	135	True	0.5	193	150
+sim	45_a_59	650	Switzerland	55	Male	asymptomatic	False	normal	155	False	0.1	247.22	115
+nao	45_a_59	407	Hungary	49	Female	atypical angina	False	normal	164	False	0	201	124
+sim	45_a_59	48	Cleveland	50	Male	asymptomatic	False	lv hypertrophy	128	False	2.6	243	150
+sim	45_a_59	629	Switzerland	51	Male	asymptomatic	True	normal	104	False	0	247.22	120
+nao	ate_44	148	Cleveland	41	Male	non-anginal	False	normal	179	False	0	250	112
+sim	60_ou_mais	120	Cleveland	65	Male	asymptomatic	False	lv hypertrophy	127	False	2.8	254	135
+sim	60_ou_mais	723	VA Long Beach	60	Male	asymptomatic	False	st-t abnormality	140	True	1.5	218	132
+sim	45_a_59	200	Cleveland	59	Male	typical angina	False	lv hypertrophy	125	False	0	273	160
+sim	ate_44	212	Cleveland	38	Male	typical angina	False	normal	182	True	3.8	231	120
+sim	60_ou_mais	98	Cleveland	60	Female	asymptomatic	False	lv hypertrophy	157	False	2.6	258	150
+sim	ate_44	293	Cleveland	44	Male	asymptomatic	False	normal	144	True	2.8	169	120
+nao	45_a_59	430	Hungary	52	Female	asymptomatic	False	normal	140	True	1.5	180	130
+sim	45_a_59	519	Hungary	52	Male	asymptomatic	False	normal	120	True	2	225	130
+nao	45_a_59	402	Hungary	48	Male	atypical angina	False	normal	160	False	0	245	130
+nao	45_a_59	222	Cleveland	54	Female	non-anginal	False	lv hypertrophy	167	False	0	267	108
+sim	45_a_59	594	Hungary	54	Female	non-anginal	False	st-t abnormality	100	True	0	294	130
+nao	45_a_59	8	Cleveland	57	Female	asymptomatic	False	normal	163	True	0.6	354	120
+nao	ate_44	350	Hungary	41	Female	atypical angina	False	normal	180	False	0	184	125
+sim	60_ou_mais	696	Switzerland	62	Male	asymptomatic	False	st-t abnormality	78	False	2	247.22	150
+nao	ate_44	296	Cleveland	41	Male	atypical angina	False	normal	182	False	0	157	120
+nao	45_a_59	473	Hungary	56	Male	non-anginal	False	normal	128	True	1	276	130
+sim	45_a_59	575	Hungary	56	Female	atypical angina	False	normal	150	False	1	279	120
+nao	45_a_59	113	Cleveland	52	Male	typical angina	False	lv hypertrophy	190	False	0	186	118
+nao	ate_44	871	VA Long Beach	41	Male	asymptomatic	False	normal	128	True	1.5	171	150
+sim	45_a_59	669	Switzerland	58	Male	asymptomatic	False	st-t abnormality	105	True	0	247.22	170
+nao	45_a_59	251	Cleveland	57	Male	asymptomatic	False	normal	126	True	1.5	201	110
+sim	60_ou_mais	171	Cleveland	70	Male	non-anginal	False	normal	112	True	2.9	269	160
+sim	60_ou_mais	137	Cleveland	70	Male	asymptomatic	False	normal	125	True	2.6	174	145
+sim	60_ou_mais	677	Switzerland	60	Male	asymptomatic	False	st-t abnormality	130	True	1.1	247.22	130
+sim	45_a_59	105	Cleveland	49	Male	non-anginal	False	normal	139	False	2	188	120
+sim	60_ou_mais	881	VA Long Beach	62	Male	asymptomatic	False	st-t abnormality	120	True	3	170	132.264
+sim	45_a_59	63	Cleveland	58	Male	asymptomatic	False	lv hypertrophy	131	True	2.2	216	128
+nao	60_ou_mais	758	VA Long Beach	60	Male	asymptomatic	False	normal	133	True	2	247.22	120
+sim	60_ou_mais	773	VA Long Beach	62	Male	asymptomatic	False	st-t abnormality	97	True	1.6	153	152
+nao	45_a_59	485	Hungary	59	Male	non-anginal	False	normal	100	False	0	213	180
+nao	ate_44	135	Cleveland	43	Female	non-anginal	False	normal	165	False	0.2	213	122
+sim	ate_44	495	Hungary	35	Male	atypical angina	False	normal	140	False	0	257	110
+sim	45_a_59	644	Switzerland	53	Male	asymptomatic	False	lv hypertrophy	135	True	1	247.22	130
+nao	45_a_59	444	Hungary	54	Female	atypical angina	False	normal	138	False	1	221	120
+nao	45_a_59	20	Cleveland	49	Male	atypical angina	False	normal	171	False	0.6	266	130
+sim	45_a_59	903	VA Long Beach	55	Male	asymptomatic	False	lv hypertrophy	127	True	1.7	226	120
+sim	45_a_59	539	Hungary	48	Male	asymptomatic	False	normal	92	True	1.5	329	160
+sim	45_a_59	660	Switzerland	56	Male	asymptomatic	False	normal	121	True	1.8	247.22	140
+sim	45_a_59	237	Cleveland	56	Male	asymptomatic	True	lv hypertrophy	103	True	1.6	283	130
+nao	45_a_59	433	Hungary	52	Male	atypical angina	False	normal	165	False	0	196	160
+nao	45_a_59	231	Cleveland	52	Female	non-anginal	False	lv hypertrophy	169	False	0.1	196	136
+sim	60_ou_mais	786	VA Long Beach	69	Male	non-anginal	False	st-t abnormality	118	False	2.5	247.22	140
+sim	45_a_59	666	Switzerland	57	Male	asymptomatic	False	normal	182	False	0.7	247.22	95
+sim	60_ou_mais	295	Cleveland	63	Female	asymptomatic	False	normal	136	True	0	197	124
+sim	60_ou_mais	763	VA Long Beach	61	Male	asymptomatic	True	st-t abnormality	86	False	1.5	247.22	132.264
+sim	ate_44	606	Switzerland	38	Male	asymptomatic	False	normal	150	False	0	247.22	135
+sim	45_a_59	559	Hungary	46	Male	typical angina	True	normal	175	False	2	272	140
+sim	45_a_59	262	Cleveland	58	Female	atypical angina	True	lv hypertrophy	152	False	0	319	136
+nao	45_a_59	483	Hungary	59	Male	atypical angina	False	normal	150	False	0	287	140
+nao	60_ou_mais	257	Cleveland	67	Female	asymptomatic	False	normal	142	False	0.3	223	106
+sim	45_a_59	299	Cleveland	45	Male	typical angina	False	normal	132	False	1.2	264	110
+nao	ate_44	211	Cleveland	37	Female	non-anginal	False	normal	170	False	0	215	120
+nao	45_a_59	422	Hungary	51	Female	non-anginal	False	normal	160	True	2	220	130
+nao	45_a_59	382	Hungary	46	Female	asymptomatic	False	normal	90	False	0	238	130
+sim	45_a_59	777	VA Long Beach	53	Male	asymptomatic	False	st-t abnormality	140	True	1.5	247.22	154
+sim	45_a_59	913	VA Long Beach	53	Male	asymptomatic	True	st-t abnormality	128	True	1.5	300	144
+sim	45_a_59	890	VA Long Beach	57	Male	atypical angina	True	st-t abnormality	120	False	0.8	285	180
+nao	45_a_59	400	Hungary	48	Female	asymptomatic	False	normal	130	True	1	227	150
+nao	ate_44	256	Cleveland	42	Female	non-anginal	False	normal	173	False	0	209	120
+nao	45_a_59	404	Hungary	48	Male	non-anginal	False	normal	138	False	0	211	110
+sim	60_ou_mais	162	Cleveland	77	Male	asymptomatic	False	lv hypertrophy	162	True	0	304	125
+sim	60_ou_mais	894	VA Long Beach	74	Male	non-anginal	True	normal	94	False	0	237	140
+sim	60_ou_mais	230	Cleveland	66	Male	asymptomatic	False	lv hypertrophy	132	True	0.1	212	112
+sim	60_ou_mais	826	VA Long Beach	61	Male	asymptomatic	False	st-t abnormality	135	True	4	282	120
+nao	ate_44	770	VA Long Beach	42	Male	non-anginal	False	normal	160	False	0	240	134
+nao	ate_44	326	Hungary	37	Female	asymptomatic	False	st-t abnormality	184	False	0	173	130
+sim	45_a_59	287	Cleveland	58	Female	asymptomatic	True	lv hypertrophy	146	True	2.8	225	170
+nao	45_a_59	398	Hungary	48	Female	asymptomatic	False	normal	175	False	2	163	108
+nao	ate_44	892	VA Long Beach	37	Male	non-anginal	False	lv hypertrophy	165	False	1	240	118

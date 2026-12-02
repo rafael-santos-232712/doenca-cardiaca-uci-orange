@@ -1,0 +1,129 @@
+Selected,id,5. SVM,5. SVM (nao),5. SVM (sim),age,sex,dataset,cp,trestbps,chol,fbs,restecg,thalch,exang,oldpeak,slope,ca,thal
+No,1,nao,0.523473,0.476527,63,Male,Cleveland,typical angina,145.0,233.0,True,lv hypertrophy,150.0,False,2.3,downsloping,0.0,fixed defect
+No,3,sim,0.12023,0.87977,67,Male,Cleveland,asymptomatic,120.0,229.0,False,lv hypertrophy,129.0,True,2.6,flat,2.0,reversable defect
+No,6,nao,0.723891,0.276109,56,Male,Cleveland,atypical angina,120.0,236.0,False,normal,178.0,False,0.8,upsloping,0.0,normal
+No,11,sim,0.372214,0.627786,57,Male,Cleveland,asymptomatic,140.0,192.0,False,normal,148.0,False,0.4,flat,0.0,fixed defect
+No,14,nao,0.720904,0.279096,44,Male,Cleveland,atypical angina,120.0,263.0,False,normal,173.0,False,0.0,upsloping,0.0,reversable defect
+No,16,nao,0.817319,0.182681,57,Male,Cleveland,non-anginal,150.0,168.0,False,normal,174.0,False,1.6,upsloping,0.0,normal
+No,26,nao,0.894388,0.105612,50,Female,Cleveland,non-anginal,120.0,219.0,False,normal,158.0,False,1.6,flat,0.0,normal
+No,27,nao,0.780139,0.219861,58,Female,Cleveland,non-anginal,120.0,340.0,False,normal,172.0,False,0.0,upsloping,0.0,normal
+No,31,nao,0.803193,0.196807,69,Female,Cleveland,typical angina,140.0,239.0,False,normal,151.0,False,1.8,upsloping,2.0,normal
+No,36,sim,0.365893,0.634107,42,Male,Cleveland,asymptomatic,140.0,226.0,False,normal,178.0,False,0.0,upsloping,0.0,normal
+No,41,nao,0.605978,0.394022,65,Female,Cleveland,asymptomatic,150.0,225.0,False,lv hypertrophy,114.0,False,1.0,flat,3.0,reversable defect
+No,45,nao,0.591162,0.408838,61,Female,Cleveland,asymptomatic,130.0,330.0,False,lv hypertrophy,169.0,False,0.0,upsloping,0.0,normal
+No,52,sim,0.423276,0.576724,65,Male,Cleveland,asymptomatic,120.0,177.0,False,normal,140.0,False,0.4,upsloping,0.0,reversable defect
+No,55,sim,0.165545,0.834455,60,Male,Cleveland,asymptomatic,130.0,253.0,False,normal,144.0,True,1.4,upsloping,1.0,reversable defect
+No,61,sim,0.350383,0.649617,51,Female,Cleveland,asymptomatic,130.0,305.0,False,normal,142.0,True,1.2,flat,0.0,reversable defect
+No,70,nao,0.602969,0.397031,46,Male,Cleveland,non-anginal,150.0,231.0,False,normal,147.0,False,3.6,flat,0.0,normal
+No,73,sim,0.126423,0.873577,62,Male,Cleveland,asymptomatic,120.0,267.0,False,normal,99.0,True,1.8,flat,2.0,reversable defect
+No,80,sim,0.159653,0.840347,58,Male,Cleveland,asymptomatic,150.0,270.0,False,lv hypertrophy,111.0,True,0.8,upsloping,0.0,reversable defect
+No,81,sim,0.140246,0.859754,45,Male,Cleveland,asymptomatic,104.0,208.0,False,lv hypertrophy,148.0,True,3.0,flat,0.0,normal
+No,85,nao,0.657674,0.342326,52,Male,Cleveland,atypical angina,120.0,325.0,False,normal,172.0,False,0.2,upsloping,0.0,normal
+No,100,sim,0.347194,0.652806,48,Male,Cleveland,asymptomatic,122.0,222.0,False,lv hypertrophy,186.0,False,0.0,upsloping,0.0,normal
+No,116,nao,0.664249,0.335751,41,Male,Cleveland,atypical angina,135.0,203.0,False,normal,132.0,False,0.0,flat,0.0,fixed defect
+No,121,sim,0.429829,0.570171,48,Male,Cleveland,asymptomatic,130.0,256.0,True,lv hypertrophy,150.0,True,0.0,upsloping,2.0,reversable defect
+No,123,nao,0.508516,0.491484,51,Male,Cleveland,non-anginal,100.0,222.0,False,normal,143.0,True,1.2,flat,0.0,normal
+No,133,nao,0.627268,0.372732,29,Male,Cleveland,atypical angina,130.0,204.0,False,lv hypertrophy,202.0,False,0.0,upsloping,0.0,normal
+No,140,nao,0.71161,0.28839,51,Male,Cleveland,non-anginal,125.0,245.0,True,lv hypertrophy,166.0,False,2.4,flat,0.0,normal
+No,143,nao,0.762022,0.237978,52,Male,Cleveland,atypical angina,128.0,205.0,True,normal,184.0,False,0.0,upsloping,0.0,normal
+No,145,nao,0.519222,0.480778,58,Male,Cleveland,non-anginal,105.0,240.0,False,lv hypertrophy,154.0,True,0.6,flat,0.0,reversable defect
+No,150,nao,0.772415,0.227585,60,Female,Cleveland,non-anginal,102.0,318.0,False,normal,160.0,False,0.0,upsloping,1.0,normal
+No,152,nao,0.647607,0.352393,42,Female,Cleveland,asymptomatic,102.0,265.0,False,lv hypertrophy,122.0,False,0.6,flat,0.0,normal
+No,158,sim,0.320265,0.679735,58,Male,Cleveland,asymptomatic,125.0,300.0,False,lv hypertrophy,171.0,False,0.0,upsloping,2.0,reversable defect
+No,159,sim,0.200949,0.799051,60,Male,Cleveland,asymptomatic,140.0,293.0,False,lv hypertrophy,170.0,False,1.2,flat,2.0,reversable defect
+No,165,nao,0.802142,0.197858,48,Male,Cleveland,non-anginal,124.0,255.0,True,normal,175.0,False,0.0,upsloping,2.0,normal
+No,168,sim,0.493846,0.506154,54,Female,Cleveland,atypical angina,132.0,288.0,True,lv hypertrophy,159.0,True,0.0,upsloping,1.0,normal
+No,173,sim,0.392719,0.607281,59,Female,Cleveland,asymptomatic,174.0,249.0,False,normal,143.0,True,0.0,flat,0.0,normal
+No,176,sim,0.0954072,0.904593,57,Male,Cleveland,asymptomatic,152.0,274.0,False,normal,88.0,True,1.2,flat,1.0,reversable defect
+No,193,sim,0.423799,0.576201,43,Male,Cleveland,asymptomatic,132.0,247.0,True,lv hypertrophy,143.0,True,0.1,flat,,reversable defect
+No,202,sim,0.326694,0.673306,64,Female,Cleveland,asymptomatic,180.0,325.0,False,normal,154.0,True,0.0,upsloping,0.0,normal
+No,214,sim,0.47382,0.52618,66,Female,Cleveland,asymptomatic,178.0,228.0,True,normal,165.0,True,1.0,flat,2.0,reversable defect
+No,215,sim,0.293771,0.706229,52,Male,Cleveland,asymptomatic,112.0,230.0,False,normal,160.0,False,0.0,upsloping,1.0,normal
+No,217,nao,0.851959,0.148041,46,Female,Cleveland,atypical angina,105.0,204.0,False,normal,172.0,False,0.0,upsloping,0.0,normal
+No,240,nao,0.656403,0.343597,42,Male,Cleveland,atypical angina,120.0,295.0,False,normal,162.0,False,0.0,upsloping,0.0,normal
+No,248,sim,0.176852,0.823148,47,Male,Cleveland,asymptomatic,110.0,275.0,False,lv hypertrophy,118.0,True,1.0,flat,1.0,normal
+No,253,sim,0.15972,0.84028,64,Male,Cleveland,asymptomatic,128.0,263.0,False,normal,105.0,True,0.2,flat,1.0,reversable defect
+No,255,sim,0.287091,0.712909,43,Male,Cleveland,asymptomatic,115.0,303.0,False,normal,181.0,False,1.2,flat,0.0,normal
+No,259,sim,0.382006,0.617994,70,Male,Cleveland,atypical angina,156.0,245.0,False,lv hypertrophy,143.0,False,0.0,upsloping,0.0,normal
+No,275,nao,0.628602,0.371398,59,Male,Cleveland,typical angina,134.0,204.0,False,normal,162.0,False,0.8,upsloping,2.0,normal
+No,276,nao,0.53602,0.46398,64,Male,Cleveland,typical angina,170.0,227.0,False,lv hypertrophy,155.0,False,0.6,flat,0.0,reversable defect
+No,291,nao,0.613071,0.386929,67,Male,Cleveland,non-anginal,152.0,212.0,False,lv hypertrophy,150.0,False,0.8,flat,0.0,reversable defect
+No,303,nao,0.820869,0.179131,38,Male,Cleveland,non-anginal,138.0,175.0,False,normal,173.0,False,0.0,upsloping,,normal
+No,313,nao,0.851739,0.148261,34,Female,Hungary,atypical angina,130.0,161.0,False,normal,190.0,False,0.0,,,
+No,315,nao,0.634534,0.365466,34,Male,Hungary,atypical angina,98.0,220.0,False,normal,150.0,False,0.0,,,
+No,321,nao,0.760467,0.239533,36,Male,Hungary,non-anginal,112.0,340.0,False,normal,184.0,False,1.0,flat,,normal
+No,343,sim,0.192115,0.807885,39,Male,Hungary,asymptomatic,130.0,307.0,False,normal,140.0,False,0.0,,,
+No,349,nao,0.821305,0.178695,41,Female,Hungary,atypical angina,110.0,250.0,False,st-t abnormality,142.0,False,0.0,,,
+No,362,sim,0.271127,0.728873,42,Male,Hungary,asymptomatic,140.0,358.0,False,normal,170.0,False,0.0,,,
+No,367,nao,0.741518,0.258482,43,Female,Hungary,atypical angina,120.0,266.0,False,normal,118.0,False,0.0,,,
+No,374,sim,0.287343,0.712657,44,Male,Hungary,asymptomatic,150.0,412.0,False,normal,170.0,False,0.0,,,
+No,377,sim,0.483272,0.516728,45,Female,Hungary,asymptomatic,132.0,297.0,False,normal,144.0,False,0.0,,,
+No,385,nao,0.705526,0.294474,46,Male,Hungary,non-anginal,150.0,163.0,,normal,116.0,False,0.0,,,
+No,390,nao,0.837304,0.162696,47,Female,Hungary,non-anginal,130.0,,False,normal,145.0,False,2.0,flat,,
+No,399,nao,0.637953,0.362047,48,Female,Hungary,asymptomatic,120.0,254.0,False,st-t abnormality,110.0,False,0.0,,,
+No,403,nao,0.577421,0.422579,48,Male,Hungary,atypical angina,140.0,238.0,False,normal,118.0,False,0.0,,,
+No,412,sim,0.217171,0.782829,49,Male,Hungary,asymptomatic,140.0,,False,normal,130.0,False,0.0,,,
+No,432,nao,0.676756,0.323244,52,Male,Hungary,atypical angina,140.0,100.0,False,normal,138.0,True,0.0,,,
+No,443,sim,0.278012,0.721988,53,Male,Hungary,asymptomatic,140.0,243.0,False,normal,155.0,False,0.0,,,
+No,452,nao,0.715252,0.284748,54,Male,Hungary,atypical angina,110.0,208.0,False,normal,142.0,False,0.0,,,
+No,461,nao,0.756956,0.243044,55,Female,Hungary,atypical angina,122.0,320.0,False,normal,155.0,False,0.0,,,
+No,477,nao,0.597763,0.402237,57,Male,Hungary,atypical angina,140.0,260.0,True,normal,140.0,False,0.0,,,fixed defect
+No,478,nao,0.690567,0.309433,58,Male,Hungary,atypical angina,130.0,230.0,False,normal,150.0,False,0.0,,,
+No,479,nao,0.54887,0.45113,58,Male,Hungary,atypical angina,130.0,251.0,False,normal,110.0,False,0.0,,,
+No,480,nao,0.807065,0.192935,58,Male,Hungary,non-anginal,140.0,179.0,False,normal,160.0,False,0.0,,,
+No,492,sim,0.146437,0.853563,31,Male,Hungary,asymptomatic,120.0,270.0,False,normal,153.0,True,1.5,flat,,
+No,509,sim,0.102517,0.897483,47,Male,Hungary,asymptomatic,150.0,226.0,False,normal,98.0,True,1.5,flat,0.0,reversable defect
+No,524,nao,0.694577,0.305423,58,Male,Hungary,non-anginal,130.0,213.0,False,st-t abnormality,140.0,False,0.0,,,fixed defect
+No,528,sim,0.325718,0.674282,65,Male,Hungary,asymptomatic,140.0,306.0,True,normal,87.0,True,1.5,flat,,
+No,545,sim,0.492522,0.507478,54,Male,Hungary,non-anginal,120.0,237.0,False,normal,150.0,True,1.5,,,reversable defect
+No,549,sim,0.234169,0.765831,54,Male,Hungary,asymptomatic,200.0,198.0,False,normal,142.0,True,2.0,flat,,
+No,553,sim,0.382921,0.617079,58,Male,Hungary,non-anginal,160.0,211.0,True,st-t abnormality,92.0,False,0.0,,,
+No,555,nao,0.563845,0.436155,41,Male,Hungary,asymptomatic,130.0,172.0,False,st-t abnormality,130.0,False,2.0,flat,,
+No,563,sim,0.139607,0.860393,49,Male,Hungary,asymptomatic,140.0,234.0,False,normal,140.0,True,1.0,flat,,
+No,564,nao,0.7612,0.2388,51,Male,Hungary,non-anginal,135.0,160.0,False,normal,150.0,False,2.0,flat,,
+No,565,sim,0.316806,0.683194,52,Male,Hungary,asymptomatic,112.0,342.0,False,st-t abnormality,96.0,True,1.0,flat,,
+No,568,sim,0.192807,0.807193,52,Male,Hungary,asymptomatic,160.0,246.0,False,st-t abnormality,82.0,True,4.0,flat,,
+No,588,sim,0.164506,0.835494,49,Male,Hungary,asymptomatic,128.0,212.0,False,normal,96.0,True,0.0,,,
+No,593,sim,0.0917056,0.908294,52,Male,Hungary,asymptomatic,160.0,331.0,False,normal,94.0,True,2.5,,,
+No,605,sim,0.330751,0.669249,38,Male,Switzerland,non-anginal,115.0,0.0,False,normal,128.0,True,0.0,flat,,reversable defect
+No,610,sim,0.231818,0.768182,42,Male,Switzerland,asymptomatic,105.0,0.0,,normal,128.0,True,-1.5,downsloping,,
+No,622,sim,0.210092,0.789908,48,Male,Switzerland,asymptomatic,115.0,0.0,,normal,128.0,False,0.0,flat,,fixed defect
+No,626,sim,0.133979,0.866021,50,Male,Switzerland,asymptomatic,145.0,0.0,,normal,139.0,True,0.7,flat,,
+No,632,sim,0.286915,0.713085,51,Male,Switzerland,asymptomatic,140.0,0.0,False,normal,60.0,False,0.0,flat,,normal
+No,641,sim,0.353793,0.646207,53,Male,Switzerland,non-anginal,160.0,0.0,,lv hypertrophy,122.0,True,0.0,,,reversable defect
+No,647,sim,0.0980225,0.901978,54,Male,Switzerland,asymptomatic,130.0,0.0,,normal,110.0,True,3.0,flat,,reversable defect
+No,651,nao,0.527386,0.472614,55,Male,Switzerland,asymptomatic,120.0,0.0,False,st-t abnormality,92.0,False,0.3,upsloping,,reversable defect
+No,652,sim,0.234011,0.765989,55,Male,Switzerland,asymptomatic,140.0,0.0,False,normal,83.0,False,0.0,flat,,reversable defect
+No,661,nao,0.707335,0.292665,57,Male,Switzerland,non-anginal,105.0,0.0,,normal,148.0,False,0.3,flat,,
+No,662,sim,0.288796,0.711204,57,Male,Switzerland,asymptomatic,110.0,0.0,,st-t abnormality,131.0,True,1.4,upsloping,1.0,
+No,670,nao,0.719794,0.280206,59,Male,Switzerland,non-anginal,125.0,0.0,,normal,175.0,False,2.6,flat,,
+No,685,sim,0.410477,0.589523,61,Male,Switzerland,asymptomatic,130.0,0.0,False,lv hypertrophy,115.0,False,0.0,flat,,reversable defect
+No,693,sim,0.23281,0.76719,62,Male,Switzerland,non-anginal,160.0,0.0,False,normal,72.0,True,0.0,flat,,normal
+No,700,sim,0.361676,0.638324,63,Male,Switzerland,asymptomatic,150.0,0.0,,st-t abnormality,154.0,False,3.7,upsloping,,
+No,728,sim,0.301857,0.698143,60,Male,VA Long Beach,non-anginal,180.0,0.0,False,st-t abnormality,140.0,True,1.5,flat,,
+No,729,sim,0.429152,0.570848,60,Male,VA Long Beach,non-anginal,120.0,0.0,,normal,141.0,True,2.0,upsloping,,
+No,730,nao,0.550988,0.449012,60,Male,VA Long Beach,atypical angina,160.0,267.0,True,st-t abnormality,157.0,False,0.5,flat,,
+No,735,sim,0.359764,0.640236,57,Male,VA Long Beach,asymptomatic,128.0,0.0,True,st-t abnormality,148.0,True,1.0,flat,,
+No,737,sim,0.201981,0.798019,63,Male,VA Long Beach,asymptomatic,170.0,177.0,False,normal,84.0,True,2.5,downsloping,,
+No,739,sim,0.426831,0.573169,63,Male,VA Long Beach,asymptomatic,126.0,0.0,False,st-t abnormality,120.0,False,1.5,downsloping,,
+No,745,nao,0.707938,0.292062,52,Male,VA Long Beach,non-anginal,128.0,0.0,False,st-t abnormality,180.0,False,3.0,upsloping,,
+No,755,sim,0.28294,0.71706,52,Male,VA Long Beach,non-anginal,122.0,0.0,False,normal,110.0,True,2.0,downsloping,,
+No,762,nao,0.512324,0.487676,40,Male,VA Long Beach,asymptomatic,125.0,0.0,True,normal,165.0,False,0.0,,,reversable defect
+No,784,sim,0.218973,0.781027,56,Male,VA Long Beach,non-anginal,170.0,0.0,False,lv hypertrophy,123.0,True,2.5,,,
+No,787,sim,0.471799,0.528201,67,Male,VA Long Beach,typical angina,142.0,270.0,True,normal,125.0,False,2.5,upsloping,,
+No,800,sim,0.402682,0.597318,64,Female,VA Long Beach,asymptomatic,142.0,276.0,False,normal,140.0,True,1.0,flat,,reversable defect
+No,803,sim,0.433152,0.566848,67,Male,VA Long Beach,asymptomatic,160.0,384.0,True,st-t abnormality,130.0,True,0.0,flat,,
+No,805,sim,0.171766,0.828234,65,Male,VA Long Beach,asymptomatic,136.0,248.0,False,normal,140.0,True,4.0,downsloping,,
+No,806,sim,0.145681,0.854319,63,Male,VA Long Beach,asymptomatic,130.0,308.0,False,normal,138.0,True,2.0,flat,,
+No,812,sim,0.271468,0.728532,40,Male,VA Long Beach,non-anginal,106.0,240.0,False,normal,80.0,True,0.0,,,reversable defect
+No,822,sim,0.134995,0.865005,65,Male,VA Long Beach,asymptomatic,150.0,235.0,False,normal,120.0,True,1.5,flat,,
+No,828,sim,0.13664,0.86336,59,Male,VA Long Beach,asymptomatic,124.0,,False,normal,117.0,True,1.0,flat,,
+No,829,nao,0.658016,0.341984,55,Male,VA Long Beach,asymptomatic,150.0,160.0,False,st-t abnormality,150.0,False,0.0,,,
+No,847,sim,0.34155,0.65845,54,Female,VA Long Beach,asymptomatic,138.0,274.0,False,normal,105.0,True,1.5,flat,,
+No,855,sim,0.222263,0.777737,55,Male,VA Long Beach,asymptomatic,172.0,260.0,False,normal,73.0,False,2.0,,,
+No,864,sim,0.135768,0.864232,64,Male,VA Long Beach,asymptomatic,134.0,273.0,False,normal,102.0,True,4.0,downsloping,,
+No,874,sim,0.113607,0.886393,55,Male,VA Long Beach,asymptomatic,158.0,217.0,False,normal,110.0,True,2.5,flat,,
+No,901,sim,0.440487,0.559513,57,Male,VA Long Beach,asymptomatic,122.0,264.0,False,lv hypertrophy,100.0,False,0.0,,,
+No,904,sim,0.316423,0.683577,56,Male,VA Long Beach,asymptomatic,130.0,203.0,True,normal,98.0,False,1.5,flat,,reversable defect
+No,910,nao,0.70498,0.29502,68,Male,VA Long Beach,non-anginal,134.0,254.0,True,normal,151.0,True,0.0,,,normal
+No,920,sim,0.476236,0.523764,62,Male,VA Long Beach,atypical angina,120.0,254.0,False,lv hypertrophy,93.0,True,0.0,,,
