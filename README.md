@@ -53,4 +53,4 @@ Orange 3 (3.40+). Abra o `.ows` com `dados/` e `modelos/` ao lado (caminhos rela
 
 ## 👥 Autoria
 
-Trabalho em grupo — Aprendizagem Supervisionada. Integrantes: **[SEU NOME]**, **[COLEGA 1]**, **[COLEGA 2]**.
+Trabalho em grupo — Aprendizagem Supervisionada. Integrantes: **[Rafael Rodrigues]**, ** Patricia Lima**, **Carlos**.
